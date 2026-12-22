@@ -1,0 +1,9 @@
+[
+  {"id": 1001, "financial_status": "paid",
+   "shipping_address": {"name": "Sample Buyer", "address1": "1 Example Street", "city": "Lyon", "zip": "69001", "country_code": "FR"},
+   "line_items": [{"print_file": "https://files.example.com/1001.pdf", "quantity": 1}]},
+  {"id": 1002, "financial_status": "pending", "line_items": []},
+  {"id": 1003, "financial_status": "paid",
+   "shipping_address": {"name": "No Street", "city": "Paris", "zip": "75001", "country_code": "FR"},
+   "line_items": [{"print_file": "https://files.example.com/1003.pdf", "quantity": 2}]}
+]

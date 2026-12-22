@@ -1,0 +1,10 @@
+6 rows read, 4 kept.
+
+To check by hand (3):
+line 3: E-mail: 'paul.martin@example' is not a valid address
+line 5: Phone: '12' cannot be read as a phone number
+line 5: Signup date: 'soon' cannot be read as a date
+
+Merged (2):
+line 4: merged into line 2 (marie.durand@example.com)
+line 4: City differs, kept 'Lyon', dropped 'Lyon 3e'
